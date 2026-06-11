@@ -1,0 +1,33 @@
+﻿{
+    "inputValues":  [
+                        {
+                            "index":  0,
+                            "value":  "01/10/2024"
+                        },
+                        {
+                            "index":  1,
+                            "value":  "10/06/2026"
+                        }
+                    ],
+    "requests":  [
+                     {
+                         "type":  "xhr",
+                         "method":  "POST",
+                         "url":  "https://api.2gold.biz/api/Report/WebReportReceiveInterest",
+                         "body":  "{\"GeneralSearch\":\"\",\"FromDate\":\"01/10/2024\",\"ToDate\":\"11/06/2026\",\"TypeProduct\":0,\"StaffID\":0,\"Page\":1,\"PerPage\":50,\"Field\":\"\",\"Sort\":\"\",\"ShopID\":51943,\"UserID\":56249,\"Token\":\"a5131e9c-f60f-49d2-8fea-7b57bd59bed9\"}"
+                     },
+                     {
+                         "type":  "xhr",
+                         "method":  "POST",
+                         "url":  "https://api.2gold.biz/api/Report/WebReportReceiveInterest",
+                         "body":  "{\"GeneralSearch\":\"\",\"FromDate\":\"01/10/2024\",\"ToDate\":\"10/06/2026\",\"TypeProduct\":0,\"StaffID\":0,\"Page\":1,\"PerPage\":50,\"Field\":\"\",\"Sort\":\"\",\"ShopID\":51943,\"UserID\":56249,\"Token\":\"a5131e9c-f60f-49d2-8fea-7b57bd59bed9\"}"
+                     }
+                 ],
+    "firstRows":  [
+                      "1\tTG-4\tPhương IP14 PRM Tiền Giang\t\t5,700,000\ticloud\t28/10/2024 23:45\t+1,700,000\t\t+1,700,000\tĐóng hợp đồng",
+                      "2\tTG-6\tChung IP15 PRM Thủ Đức HCM\t\t12,600,000\ticloud\t28/10/2024 23:54\t+3,600,000\t\t+3,600,000\tĐóng hợp đồng",
+                      "3\tTG-1\tVân IP11 PRO Tiền Giang\t\t4,350,000\ticloud\t29/10/2024 17:10\t+1,350,000\t\t+1,350,000\tĐóng hợp đồng",
+                      "4\tTG-3\tĐiệp XSM Đồng Tháp\t\t3,000,000\ticloud\t03/11/2024 16:28\t+1,000,000\t\t+1,000,000\tĐóng hợp đồng",
+                      "5\tTG-2\tDương IP12 PRO Hà Nội\t\t5,400,000\ticloud\t06/11/2024 18:06\t+140,000\t\t+140,000\tĐóng tiền họ"
+                  ]
+}

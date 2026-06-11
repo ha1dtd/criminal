@@ -1,0 +1,30 @@
+﻿{
+    "value":  "01/06/2026",
+    "keys":  [
+                 "__reactFiber$hbx02nxaqi8",
+                 "__reactProps$hbx02nxaqi8",
+                 "__reactEvents$hbx02nxaqi8"
+             ],
+    "props":  {
+                  "__reactProps$hbx02nxaqi8":  {
+                                                   "onChange":  "function",
+                                                   "className":  "string",
+                                                   "placeholder":  "string",
+                                                   "value":  "string",
+                                                   "options":  "object",
+                                                   "disabled":  "boolean",
+                                                   "readOnly":  "boolean",
+                                                   "defaultValue":  "undefined"
+                                               }
+              },
+    "parentKeys":  [
+                       "__reactFiber$hbx02nxaqi8",
+                       "__reactProps$hbx02nxaqi8"
+                   ],
+    "parentProps":  {
+                        "__reactProps$hbx02nxaqi8":  {
+                                                         "children":  "object",
+                                                         "className":  "string"
+                                                     }
+                    }
+}

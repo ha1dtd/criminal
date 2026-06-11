@@ -1,0 +1,188 @@
+﻿{
+    "href":  "https://2gold.biz/report-interest-detail",
+    "title":  "Chi tiết tiền lãi",
+    "bodyText":  "CH ICLOUD\nBáo xấu\n0\n0\n186\n0\n0\nicloudlepham\nMENU\nTín Chấp\nTrả góp\nQuản lý thu chi\nBáo cáo\nTổng kết giao dịch\nTổng kết lợi nhuận\nChi tiết tiền lãi\nThống kê thu tiền\nHợp đồng chờ thanh lý\nHợp đồng tất toán\nHợp đồng đang vay\nHợp đồng đã thanh lý\nHợp đồng đã xóa\nBàn giao ca\nDòng tiền theo ngày\nHỖ TRỢ\n0976862823\nHạn: 03/11/2026\nChat Telegram\nChat Zalo\nGóp ý\nTHỐNG KÊ TIỀN LÃI\nChi tiết tiền lãi\nTổng hợp\nTất cả loại hình\nTất cả nhân viên\nXuất Excel\n#\tMã HĐ\tTên khách hàng\tTên hàng\tTiền vay\tNgười giao dịch\tNgày giao dịch\tTiền lãi\tTiền khác\tTổng lãi\tLoại GD\n1\tTG-5821\tĐạt IP XSM Long An\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t-1,700,000\t\t-1,700,000\tTrả tiền thừa\n2\tTG-5821\tĐạt IP XSM Long An\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t+2,300,000\t\t+2,300,000\tĐóng hợp đồng\n3\tTG-6305\tVũ IP11 Bắc Kạn\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t-1,600,000\t\t-1,600,000\tTrả tiền thừa\n4\tTG-6305\tVũ IP11 Bắc Kạn\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t+2,100,000\t\t+2,100,000\tĐóng hợp đồng\n5\tTG-6233\tTuấn IP12 Quảng Bình\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:26\t-2,400,000\t\t-2,400,000\tTrả tiền thừa\n6\tTG-6233\tTuấn IP12 Quảng Bình\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:26\t+2,625,000\t\t+2,625,000\tĐóng hợp đồng\n7\tTG-5752\tPhú IP11 Đak Lak\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t-1,500,000\t\t-1,500,000\tTrả tiền thừa\n8\tTG-5752\tPhú IP11 Đak Lak\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t+1,800,000\t\t+1,800,000\tĐóng hợp đồng\n9\tTG-6704\tĐức XSM Vĩnh Phúc\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t-1,700,000\t\t-1,700,000\tTrả tiền thừa\n10\tTG-6704\tĐức XSM Vĩnh Phúc\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t+2,000,000\t\t+2,000,000\tĐóng hợp đồng\n11\tTG-6806\tTiến IP11 PRM Thanh Hóa\t\t4,050,000\tLê Phạm Anh\t01/06/2026 00:27\t-2,600,000\t\t-2,600,000\tTrả tiền thừa\n12\tTG-6806\tTiến IP11 PRM Thanh Hóa\t\t4,050,000\tLê Phạm Anh\t01/06/2026 00:27\t+1,050,000\t\t+1,050,000\tĐóng hợp đồng\n13\tTG-7088\tKhiêm IP11 Đồng Tháp\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t-1,600,000\t\t-1,600,000\tTrả tiền thừa\n14\tTG-7088\tKhiêm IP11 Đồng Tháp\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t+2,100,000\t\t+2,100,000\tĐóng hợp đồng\n15\tTG-5834\tBiệt IP11 Đắk Lắk\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t-1,600,000\t\t-1,600,000\tTrả tiền thừa\n16\tTG-5834\tBiệt IP11 Đắk Lắk\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:27\t+1,900,000\t\t+1,900,000\tĐóng hợp đồng\n17\tTG-6205\tPhúc IP11 PRM Đồng Tháp\t\t4,350,000\tLê Phạm Anh\t01/06/2026 00:28\t-2,700,000\t\t-2,700,000\tTrả tiền thừa\n18\tTG-6205\tPhúc IP11 PRM Đồng Tháp\t\t4,350,000\tLê Phạm Anh\t01/06/2026 00:28\t+3,045,000\t\t+3,045,000\tĐóng hợp đồng\n19\tTG-7046\tTuấn IP11 Quảng Nam\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:28\t-1,800,000\t\t-1,800,000\tTrả tiền thừa\n20\tTG-7046\tTuấn IP11 Quảng Nam\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:28\t+2,100,000\t\t+2,100,000\tĐóng hợp đồng\n21\tTG-2831\tHà Mi IP15 PRM Gia Lai\t\t12,000,000\tLê Phạm Anh\t01/06/2026 00:29\t-8,000,000\t\t-8,000,000\tTrả tiền thừa\n22\tTG-2831\tHà Mi IP15 PRM Gia Lai\t\t12,000,000\tLê Phạm Anh\t01/06/2026 00:29\t+8,800,000\t\t+8,800,000\tĐóng hợp đồng\n23\tTG-3992\tHóa IP12 PRO Gia Lai\t\t5,200,000\tLê Phạm Anh\t01/06/2026 00:29\t+1,200,000\t\t+1,200,000\tĐóng hợp đồng\n24\tTG-3447\tThắm IP11 PRM Bình Dương\t\t5,250,000\tLê Phạm Anh\t01/06/2026 00:30\t+1,250,000\t\t+1,250,000\tĐóng hợp đồng\n25\tTG-404\tNgen IP13 PRM Gia Lai\t\t10,000,000\tLê Phạm Anh\t01/06/2026 00:30\t-700,000\t\t-700,000\tTrả tiền thừa\n26\tTG-404\tNgen IP13 PRM Gia Lai\t\t10,000,000\tLê Phạm Anh\t01/06/2026 00:30\t+1,250,000\t\t+1,250,000\tĐóng hợp đồng\n27\tTG-5817\tHưng IP14 PRO Thanh Oai\t\t7,200,000\tLê Phạm Anh\t01/06/2026 00:30\t+2,200,000\t\t+2,200,000\tĐóng hợp đồng\n28\tTG-5477\tHuy IP12 PRO Bình Dương\t\t4,350,000\tLê Phạm Anh\t01/06/2026 00:30\t-2,000,000\t\t-2,000,000\tTrả tiền thừa\n29\tTG-5477\tHuy IP12 PRO Bình Dương\t\t4,350,000\tLê Phạm Anh\t01/06/2026 00:30\t+3,190,000\t\t+3,190,000\tĐóng hợp đồng\n30\tTG-6787\tTuấn IP11 Hà Nam\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:31\t-1,700,000\t\t-1,700,000\tTrả tiền thừa\n31\tTG-6787\tTuấn IP11 Hà Nam\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:31\t+2,200,000\t\t+2,200,000\tĐóng hợp đồng\n32\tTG-7060\tThảo IP12 Bình Phước\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:32\t-2,300,000\t\t-2,300,000\tTrả tiền thừa\n33\tTG-7060\tThảo IP12 Bình Phước\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:32\t+2,750,000\t\t+2,750,000\tĐóng hợp đồng\n34\tTG-6788\tNhàn IP12 Đồng Nai\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:32\t-2,400,000\t\t-2,400,000\tTrả tiền thừa\n35\tTG-6788\tNhàn IP12 Đồng Nai\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:32\t+2,625,000\t\t+2,625,000\tĐóng hợp đồng\n36\tTG-5542\tTiến XSM Thái Nguyên\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:32\t-1,100,000\t\t-1,100,000\tTrả tiền thừa\n37\tTG-5542\tTiến XSM Thái Nguyên\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:32\t+2,100,000\t\t+2,100,000\tĐóng hợp đồng\n38\tTG-6715\tThịnh IP11 Bạc Liêu (KTT)\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:32\t-1,600,000\t\t-1,600,000\tTrả tiền thừa\n39\tTG-6715\tThịnh IP11 Bạc Liêu (KTT)\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:32\t+2,000,000\t\t+2,000,000\tĐóng hợp đồng\n40\tTG-6740\tNam IP12 Bắc Giang\t\t3,600,000\tLê Phạm Anh\t01/06/2026 00:32\t-2,600,000\t\t-2,600,000\tTrả tiền thừa\n41\tTG-6740\tNam IP12 Bắc Giang\t\t3,600,000\tLê Phạm Anh\t01/06/2026 00:32\t+3,000,000\t\t+3,000,000\tĐóng hợp đồng\n42\tTG-6283\tKhang IP11 PRM Tiền Giang\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:32\t-2,000,000\t\t-2,000,000\tTrả tiền thừa\n43\tTG-6283\tKhang IP11 PRM Tiền Giang\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:32\t+2,200,000\t\t+2,200,000\tĐóng hợp đồng\n44\tTG-7109\tThư IP12 PRM Tiền Giang\t\t5,600,000\tLê Phạm Anh\t01/06/2026 00:33\t-3,200,000\t\t-3,200,000\tTrả tiền thừa\n45\tTG-7109\tThư IP12 PRM Tiền Giang\t\t5,600,000\tLê Phạm Anh\t01/06/2026 00:33\t+4,620,000\t\t+4,620,000\tĐóng hợp đồng\n46\tTG-6536\tChung IP XSM Sơn La\t\t2,900,000\tLê Phạm Anh\t01/06/2026 00:33\t-1,400,000\t\t-1,400,000\tTrả tiền thừa\n47\tTG-6536\tChung IP XSM Sơn La\t\t2,900,000\tLê Phạm Anh\t01/06/2026 00:33\t+2,000,000\t\t+2,000,000\tĐóng hợp đồng\n48\tTG-1828\tNhung IP11 PRM Bình Tân HCM\t\t5,800,000\tLê Phạm Anh\t01/06/2026 00:33\t-2,600,000\t\t-2,600,000\tTrả tiền thừa\n49\tTG-1828\tNhung IP11 PRM Bình Tân HCM\t\t5,800,000\tLê Phạm Anh\t01/06/2026 00:33\t+3,915,000\t\t+3,915,000\tĐóng hợp đồng\n50\tTG-6919\tPhụng IP11 PRO Lâm Đồng\t\t3,600,000\tLê Phạm Anh\t01/06/2026 00:33\t-2,100,000\t\t-2,100,000\tTrả",
+    "inputs":  [
+                   {
+                       "index":  0,
+                       "type":  "text",
+                       "placeholder":  "Từ ngày",
+                       "value":  "01/06/2026",
+                       "className":  "form-control d-block flatpickr-input",
+                       "name":  null,
+                       "id":  null
+                   },
+                   {
+                       "index":  1,
+                       "type":  "text",
+                       "placeholder":  "Đến ngày",
+                       "value":  "11/06/2026",
+                       "className":  "form-control d-block flatpickr-input",
+                       "name":  null,
+                       "id":  null
+                   },
+                   {
+                       "index":  2,
+                       "type":  "text",
+                       "placeholder":  "",
+                       "value":  "",
+                       "className":  "react-select__input",
+                       "name":  null,
+                       "id":  "react-select-2-input"
+                   },
+                   {
+                       "index":  3,
+                       "type":  "text",
+                       "placeholder":  "",
+                       "value":  "",
+                       "className":  "react-select__input",
+                       "name":  null,
+                       "id":  "react-select-3-input"
+                   },
+                   {
+                       "index":  4,
+                       "type":  "text",
+                       "placeholder":  "Năm",
+                       "value":  "2026",
+                       "className":  "form-control",
+                       "name":  null,
+                       "id":  null
+                   },
+                   {
+                       "index":  5,
+                       "type":  "text",
+                       "placeholder":  "",
+                       "value":  "",
+                       "className":  "react-select__input",
+                       "name":  null,
+                       "id":  "react-select-4-input"
+                   },
+                   {
+                       "index":  6,
+                       "type":  "text",
+                       "placeholder":  "",
+                       "value":  "",
+                       "className":  "react-select__input",
+                       "name":  null,
+                       "id":  "react-select-5-input"
+                   },
+                   {
+                       "index":  7,
+                       "type":  "number",
+                       "placeholder":  "",
+                       "value":  "2026",
+                       "className":  "numInput cur-year",
+                       "name":  null,
+                       "id":  null
+                   },
+                   {
+                       "index":  8,
+                       "type":  "number",
+                       "placeholder":  "",
+                       "value":  "2026",
+                       "className":  "numInput cur-year",
+                       "name":  null,
+                       "id":  null
+                   }
+               ],
+    "buttons":  [
+                    {
+                        "index":  0,
+                        "text":  "",
+                        "className":  "btn btn-sm px-3 font-size-16 header-item "
+                    },
+                    {
+                        "index":  1,
+                        "text":  "CH ICLOUD",
+                        "className":  "btn header-item d-flex align-items-center dropdown-toggle"
+                    },
+                    {
+                        "index":  2,
+                        "text":  "CH ICLOUD",
+                        "className":  "btn w-100 text-start d-flex align-items-center p-2 rounded-2 mb-2 bg-primary-subtle text-primary"
+                    },
+                    {
+                        "index":  3,
+                        "text":  "186",
+                        "className":  "btn header-item noti-icon right-bar-toggle position-relative"
+                    },
+                    {
+                        "index":  4,
+                        "text":  "icloudlepham",
+                        "className":  "btn header-item d-flex align-items-center"
+                    },
+                    {
+                        "index":  5,
+                        "text":  "Xuất Excel",
+                        "className":  "btn btn-primary"
+                    },
+                    {
+                        "index":  6,
+                        "text":  "",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  7,
+                        "text":  "",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  8,
+                        "text":  "1",
+                        "className":  "page-link fw-bold"
+                    },
+                    {
+                        "index":  9,
+                        "text":  "1",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  10,
+                        "text":  "2",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  11,
+                        "text":  "7",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  12,
+                        "text":  "",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  13,
+                        "text":  "",
+                        "className":  "page-link"
+                    },
+                    {
+                        "index":  14,
+                        "text":  "Xuất Excel",
+                        "className":  "btn btn-primary"
+                    }
+                ],
+    "selects":  [
+                    {
+                        "index":  0,
+                        "value":  "50",
+                        "className":  "form-select form-select-sm w-auto",
+                        "name":  null,
+                        "id":  null
+                    },
+                    {
+                        "index":  1,
+                        "value":  "5",
+                        "className":  "flatpickr-monthDropdown-months",
+                        "name":  null,
+                        "id":  null
+                    },
+                    {
+                        "index":  2,
+                        "value":  "5",
+                        "className":  "flatpickr-monthDropdown-months",
+                        "name":  null,
+                        "id":  null
+                    }
+                ]
+}

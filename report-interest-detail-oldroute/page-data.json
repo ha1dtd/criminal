@@ -1,0 +1,49 @@
+﻿{
+    "href":  "https://2gold.biz/login",
+    "title":  "Đăng nhập",
+    "bodyText":  "Đăng nhập vào hệ thống\nTên đăng nhập\nMật khẩu\nGhi nhớ đăng nhập\nĐăng nhập\n\nBạn chưa có tài khoản? Đăng ký ngay",
+    "inputs":  [
+                   {
+                       "index":  0,
+                       "type":  "text",
+                       "placeholder":  "Nhập tên đăng nhập",
+                       "value":  "",
+                       "className":  "form-control form-control",
+                       "name":  "email",
+                       "id":  null
+                   },
+                   {
+                       "index":  1,
+                       "type":  "password",
+                       "placeholder":  "Nhập mật khẩu",
+                       "value":  "",
+                       "className":  "form-control",
+                       "name":  "password",
+                       "id":  null
+                   },
+                   {
+                       "index":  2,
+                       "type":  "checkbox",
+                       "placeholder":  "",
+                       "value":  "on",
+                       "className":  "form-check-input",
+                       "name":  "remember",
+                       "id":  "customControlInline"
+                   }
+               ],
+    "buttons":  [
+                    {
+                        "index":  0,
+                        "text":  "",
+                        "className":  "btn btn-light "
+                    },
+                    {
+                        "index":  1,
+                        "text":  "Đăng nhập",
+                        "className":  "btn btn-primary btn-block "
+                    }
+                ],
+    "selects":  [
+
+                ]
+}

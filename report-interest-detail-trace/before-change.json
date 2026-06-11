@@ -1,0 +1,60 @@
+﻿{
+    "href":  "https://2gold.biz/report-interest-detail",
+    "requests":  [
+
+                 ],
+    "firstRows":  [
+                      "1\tTG-5821\tĐạt IP XSM Long An\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t-1,700,000\t\t-1,700,000\tTrả tiền thừa",
+                      "2\tTG-5821\tĐạt IP XSM Long An\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t+2,300,000\t\t+2,300,000\tĐóng hợp đồng",
+                      "3\tTG-6305\tVũ IP11 Bắc Kạn\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t-1,600,000\t\t-1,600,000\tTrả tiền thừa",
+                      "4\tTG-6305\tVũ IP11 Bắc Kạn\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t+2,100,000\t\t+2,100,000\tĐóng hợp đồng",
+                      "5\tTG-6233\tTuấn IP12 Quảng Bình\t\t3,750,000\tLê Phạm Anh\t01/06/2026 00:26\t-2,400,000\t\t-2,400,000\tTrả tiền thừa"
+                  ],
+    "inputValues":  [
+                        {
+                            "placeholder":  "Từ ngày",
+                            "value":  "01/06/2026",
+                            "className":  "form-control d-block flatpickr-input"
+                        },
+                        {
+                            "placeholder":  "Đến ngày",
+                            "value":  "11/06/2026",
+                            "className":  "form-control d-block flatpickr-input"
+                        },
+                        {
+                            "placeholder":  "",
+                            "value":  "",
+                            "className":  "react-select__input"
+                        },
+                        {
+                            "placeholder":  "",
+                            "value":  "",
+                            "className":  "react-select__input"
+                        },
+                        {
+                            "placeholder":  "Năm",
+                            "value":  "2026",
+                            "className":  "form-control"
+                        },
+                        {
+                            "placeholder":  "",
+                            "value":  "",
+                            "className":  "react-select__input"
+                        },
+                        {
+                            "placeholder":  "",
+                            "value":  "",
+                            "className":  "react-select__input"
+                        },
+                        {
+                            "placeholder":  "",
+                            "value":  "2026",
+                            "className":  "numInput cur-year"
+                        },
+                        {
+                            "placeholder":  "",
+                            "value":  "2026",
+                            "className":  "numInput cur-year"
+                        }
+                    ]
+}

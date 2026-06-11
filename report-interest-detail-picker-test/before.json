@@ -1,0 +1,27 @@
+﻿{
+    "inputs":  [
+                   {
+                       "index":  0,
+                       "value":  "01/06/2026",
+                       "hasPicker":  true,
+                       "pickerConfig":  {
+                                            "dateFormat":  "d/m/Y",
+                                            "allowInput":  false
+                                        }
+                   },
+                   {
+                       "index":  1,
+                       "value":  "11/06/2026",
+                       "hasPicker":  true,
+                       "pickerConfig":  {
+                                            "dateFormat":  "d/m/Y",
+                                            "allowInput":  false
+                                        }
+                   }
+               ],
+    "firstRows":  [
+                      "1\tTG-5821\tĐạt IP XSM Long An\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t-1,700,000\t\t-1,700,000\tTrả tiền thừa",
+                      "2\tTG-5821\tĐạt IP XSM Long An\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t+2,300,000\t\t+2,300,000\tĐóng hợp đồng",
+                      "3\tTG-6305\tVũ IP11 Bắc Kạn\t\t3,000,000\tLê Phạm Anh\t01/06/2026 00:26\t-1,600,000\t\t-1,600,000\tTrả tiền thừa"
+                  ]
+}
